@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OnBoard IT Tech - Intercom and Access Control Installation - Intercom Security News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest intercom security news and tips from OnBoard IT Tech - Intercom and Access Control Installation in Valley Village, CA.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 10 Jul 2026 20:19:17 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@onboardittech.com (OnBoard IT Tech - Intercom and Access Control Installation)</managingEditor>
+    <webMaster>info@onboardittech.com (OnBoard IT Tech - Intercom and Access Control Installation)</webMaster>
+    
+  </channel>
+</rss>
